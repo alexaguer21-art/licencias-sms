@@ -27,7 +27,7 @@
       "vence": "2026-12-31",
       "cliente": "CLIENTE012",
       "equipoId": "pc_j8c4qbl2mt2y3z97"
-        },
+    },
     {
       "clave": "CLIENTE014",
       "activo": true,
@@ -39,8 +39,8 @@
       "clave": "CLIENTE015",
       "activo": true,
       "vence": "2026-12-31",
-      "cliente": "CLIENTE012",
+      "cliente": "CLIENTE015",
       "equipoId": "pc_6bhhvlm6mwtzfkio"
-        },
+    }
   ]
 }
